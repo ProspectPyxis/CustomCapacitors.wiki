@@ -1,2 +1,2 @@
-All capacitors are stored in .json files, which are placed in `customcapacitors/capacitors` in the config folder.
-You can see the format for capacitors here.
+All capacitors are stored in .json files, which are placed in `customcapacitors/capacitors` in the config folder. The file can be named anything.
+You can see the format for capacitors [here](https://github.com/ProspectPyxis/CustomCapacitors/wiki/Capacitor-File-Format).
