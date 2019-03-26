@@ -21,7 +21,7 @@ A capacitor file contains the following variables:
   * **max_threshold [int, default: -1]** - If the stored power goes above this value, the capacitor will stop draining power. If set to -1, the capacitor has no max threshold.
 * **input_loss_type [string, default: "none"]** - If set to anything other than `none`, the capacitor will lose some power that is input into it. This value can either be `none`, `constant`, `percentage`, or `percentage_inverted`.
   * `none` - Capacitor does not lose any input power.
-  * `constant` - Capacitor loses a certain amount of power that is input into it.
+  * `constant` - Capacitor loses a certain amount of power that is input into it. Note that the power loss is subtracted before being compared against max input rate - for example, if a cable with 10000 FE/t output is trying to a capacitor with 5000 FE max input rate and the capacitor has 2500 FE constant input loss, the capacitor will still gain 5000 FE/t, as 10000 minus the 2500 loss is still larger than the max input rate.
   * `percentage` - Capacitor loses a percentage of power that is input into it.
   * `percentage_inverted` - Capacitor loses power based on the amount being input compared to the maximum input rate as defined in `max_input_rate`.
 * **input_loss_value [float, default: 0]** - The amount of input power lost. Different based on `input_loss_type`.
