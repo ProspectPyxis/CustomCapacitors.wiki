@@ -12,7 +12,7 @@
 }
 ```
 
-**Capacitor with constant storage loss type (loses 50 FE/t) and input loss type (loses 500 FE on input):**
+**Capacitor with constant storage loss (loses 50 FE/t) and input loss (loses 500 FE on input):**
 ```
 {
 	"id": "lossy",
